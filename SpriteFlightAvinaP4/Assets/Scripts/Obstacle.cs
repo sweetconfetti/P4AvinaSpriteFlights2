@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class Obstacle : MonoBehaviour
 {
-    publlic float maxSpinSpeed = 10f;
     public float minSize = 0.5f;
     public float maxSize = 2.0f;
     public float minSpeed = 50f;
@@ -23,6 +22,6 @@ public class Obstacle : MonoBehaviour
 
         rb = GetComponent<Rigidbody2D>();
         rb.AddForce(randomDirection * randomSpeed);
-        randomSpeed = Random.Range(minSpeed, maxSpeed) / randomSize;
+        
     }
 }
